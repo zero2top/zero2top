@@ -1,26 +1,19 @@
-### LIM SEONG MUK 😄
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fzero2top&count_bg=%23FF88D6&title_bg=%23141414&icon=java.svg&icon_color=%23FFFFFF&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)  
+### Seongmuk Lim
 
+CS student at Chungnam National University (Daejeon, South Korea)
+Interested in deep learning, data engineering, and backend development.
 
-# SKILLS ✌️  
-![Java](https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=Java&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB.svg?&style=for-the-badge&logo=Python&logoColor=white)
+## Experience
+- **Research Intern, KRISS** (Jun. – Aug. 2026): Deep learning super-resolution for ToF-SIMS mass spectrometry imaging (Python, PyTorch, ESRGAN)
+- **Data Engineering Intern, Pebblous** (Jun. – Dec. 2025): Synthetic data generation for an IITP–ETRI nuclear-accident evacuation simulation project; listed as a contributor in [AIxSIM/docs](https://github.com/AIxSIM/docs)
 
-## TOOLS 😎  
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000.svg?&style=for-the-badge&logo=IntelliJ%20IDEA&logoColor=Black)  
+## Open-Source Contribution
+**swagger-core** (OpenAPI Java library) · Nov. 2025 – Jan. 2026
+- Diagnosed [#4999](https://github.com/swagger-api/swagger-core/issues/4999): example values starting with digits (e.g. "5 lacs per annum") were parsed as numbers and truncated, because `Json31.mapper().readTree()` treats a leading digit as numeric JSON
+- Submitted a fix in `AnnotationsUtils#getSchemaFromAnnotation` with a unit test ([#5021](https://github.com/swagger-api/swagger-core/pull/5021))
+- Maintainers continued the work and merged it as [#5046](https://github.com/swagger-api/swagger-core/pull/5046) with me credited as co-author
 
-
-
-<!--
-**zero2top/zero2top** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- **Languages:** Python, C, C++, Java
+- **AI / Data:** PyTorch, NumPy, Pandas, Scikit-learn, Computer Vision, Image Processing
+- **Backend / Tools:** Spring Boot, Spring Security, MySQL, Docker, Linux, Git
