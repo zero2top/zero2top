@@ -4,7 +4,7 @@ CS student at Chungnam National University (Daejeon, South Korea)
 Interested in deep learning, data engineering, and backend development.
 
 ## Experience
-- **Research Intern, KRISS** (Jun. – Aug. 2026): Deep learning super-resolution for ToF-SIMS mass spectrometry imaging (Python, PyTorch, ESRGAN)
+- **Research Intern, KRISS** (Jun. – Aug. 2026): Deep learning super-resolution for ToF-SIMS mass spectrometry imaging (Python, PyTorch, ESRGAN) · [write-up](https://github.com/zero2top/kriss-tof-sims-super-resolution)
 - **Data Engineering Intern, Pebblous** (Jun. – Dec. 2025): Synthetic data generation for an IITP–ETRI nuclear-accident evacuation simulation project; listed as a contributor in [AIxSIM/docs](https://github.com/AIxSIM/docs)
 
 ## Open-Source Contribution
